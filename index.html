@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link href="img/favicon.ico" rel="icon" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;400&family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="./own-carousel.min.css" />
+
+    <link href="./master.css" rel="stylesheet" />
+    <title>KOPPEE</title>
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar navbar-dark navbar-expand-lg bg-transparent fixed-top">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">
+            <h1 class="px-lg-4 m-0 py-1 display-3 fw-bolder">KOPPEE</h1>
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="collapse navbar-collapse gap-5 justify-content-end pe-3"
+            id="navbarNav"
+          >
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Service</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Menu</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Pages
+                </a>
+                <ul class="dropdown-menu">
+                  <li>
+                    <a class="dropdown-item" href="#">Reservation</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#">Testimonial</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- hero -->
+      <section
+        id="carouselExampleAutoplaying"
+        class="carousel slide position-relative overlay-bottom"
+        data-bs-ride="carousel"
+      >
+        <div class="carousel-inner">
+          <div class="carousel-item active hero-slide position-relative">
+            <img
+              src="./assets/carousel-1.jpg"
+              class="d-block w-100"
+              alt="image coffee 1"
+            />
+            <div class="carousel-caption">
+              <p class="fs-4 fs-lg-2 fw-bold">We Have Been Serving</p>
+              <h3 class="fw-bolder">COFFEE</h3>
+              <p class="fs-4 fs-lg-2 fw-bold">* SINCE 1950 *</p>
+            </div>
+          </div>
+          <div class="carousel-item hero-slide position-relative">
+            <img
+              src="./assets/carousel-2.jpg"
+              class="d-block w-100"
+              alt="image coffee 1"
+            />
+            <div class="carousel-caption">
+              <p class="fs-4 fs-lg-2 fw-bold">We Have Been Serving</p>
+              <h3 class="fw-bolder">COFFEE</h3>
+              <p class="fs-4 fs-lg-2 fw-bold">* SINCE 1950 *</p>
+            </div>
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselExampleAutoplaying"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselExampleAutoplaying"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </section>
+
+      <!-- about -->
+      <section class="about py-5">
+        <div class="text-center pb-5 sec-heading">
+          <h2 class="text-uppercase fs-4 fw-bold">About Us</h2>
+          <p class="display-4 fw-bold">Serving Since 1950</p>
+        </div>
+
+        <section class="container">
+          <div class="row justify-content-center gap-3">
+            <div class="col-lg-3">
+              <h3 class="fs-1 fw-bold mb-3">Our Story</h3>
+              <p class="fs-5">
+                Eos kasd eos dolor vero vero, lorem stet diam rebum. Ipsum amet
+                sed vero dolor sea
+              </p>
+              <span class="text-muted fs-6">
+                Takimata sed vero vero no sit sed, justo clita duo no duo amet
+                et, nonumy kasd sed dolor eos diam lorem eirmod. Amet sit amet
+                amet no. Est nonumy sed labore eirmod sit magna. Erat at est
+                justo sit ut. Labor diam sed ipsum et eirmod</span
+              >
+              <button class="btn btn-lg btn-sec mt-3">Learn More</button>
+            </div>
+
+            <div class="col-lg-5">
+              <img
+                src="./assets/about.png"
+                alt="cup of coffee"
+                class="w-100 h-100 img-fluid"
+              />
+            </div>
+
+            <div class="col-lg-3">
+              <h3 class="fs-1 fw-bold mb-3">Our Vision</h3>
+              <span class="text-muted fs-6"
+                >Invidunt lorem justo sanctus clita. Erat lorem labore ea, justo
+                dolor lorem ipsum ut sed eos, ipsum et dolor kasd sit ea justo.
+                Erat justo sed sed diam. Ea et erat ut sed diam sea ipsum est
+                dolor</span
+              >
+              <ul class="list-unstyled mt-3 fs-5">
+                <li class="position-relative ps-5 mb-1">
+                  Lorem ipsum dolor sit amet
+                </li>
+                <li class="position-relative ps-5 mb-1">
+                  Lorem ipsum dolor sit amet
+                </li>
+                <li class="position-relative ps-5 mb-1">
+                  Lorem ipsum dolor sit amet
+                </li>
+              </ul>
+              <button class="btn btn-lg btn-main mt-3">Learn More</button>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- Services -->
+      <section class="services py-5">
+        <div class="text-center pb-5 sec-heading">
+          <h2 class="text-uppercase fs-4 fw-bold">Our Services</h2>
+          <p class="display-4 fw-bold">Fresh & Organic Beans</p>
+        </div>
+        <section class="container">
+          <div class="row row-cols-1 row-cols-lg-2 g-5 w-100">
+            <div class="md:col-6 service-card">
+              <article class="row">
+                <div class="col-4">
+                  <img
+                    src="./assets/service-1.jpg"
+                    alt="service 1 image"
+                    class="ratio ratio-1x1"
+                  />
+                </div>
+                <div class="col-8">
+                  <h3 class="fs-4 fw-bold ps-5 py-2 position-relative">
+                    Fastest Door Delivery
+                  </h3>
+                  <p>
+                    Sit lorem ipsum et diam elitr est dolor sed duo. Guberg sea
+                    et et lorem dolor sed est sit invidunt, dolore tempor diam
+                    ipsum takima erat tempor
+                  </p>
+                </div>
+              </article>
+            </div>
+            <div class="md:col-6 service-card">
+              <article class="row">
+                <div class="col-4">
+                  <img
+                    src="./assets/service-2.jpg"
+                    alt="service 1 image"
+                    class="ratio ratio-1x1"
+                  />
+                </div>
+                <div class="col-8">
+                  <h3 class="fs-4 fw-bold ps-5 py-2 position-relative">
+                    Fastest Door Delivery
+                  </h3>
+                  <p>
+                    Sit lorem ipsum et diam elitr est dolor sed duo. Guberg sea
+                    et et lorem dolor sed est sit invidunt, dolore tempor diam
+                    ipsum takima erat tempor
+                  </p>
+                </div>
+              </article>
+            </div>
+            <div class="md:col-6 service-card">
+              <article class="row">
+                <div class="col-4">
+                  <img
+                    src="./assets/service-3.jpg"
+                    alt="service 1 image"
+                    class="ratio ratio-1x1"
+                  />
+                </div>
+                <div class="col-8">
+                  <h3 class="fs-4 fw-bold ps-5 py-2 position-relative">
+                    Fastest Door Delivery
+                  </h3>
+                  <p>
+                    Sit lorem ipsum et diam elitr est dolor sed duo. Guberg sea
+                    et et lorem dolor sed est sit invidunt, dolore tempor diam
+                    ipsum takima erat tempor
+                  </p>
+                </div>
+              </article>
+            </div>
+            <div class="md:col-6 service-card">
+              <article class="row">
+                <div class="col-4">
+                  <img
+                    src="./assets/service-4.jpg"
+                    alt="service 1 image"
+                    class="ratio ratio-1x1"
+                  />
+                </div>
+                <div class="col-8">
+                  <h3 class="fs-4 fw-bold ps-5 py-2 position-relative">
+                    Fastest Door Delivery
+                  </h3>
+                  <p>
+                    Sit lorem ipsum et diam elitr est dolor sed duo. Guberg sea
+                    et et lorem dolor sed est sit invidunt, dolore tempor diam
+                    ipsum takima erat tempor
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- offer -->
+      <section
+        class="offer position-relative overlay-top overlay-bottom px-2 text-white d-flex justify-content-center align-items-center"
+      >
+        <div class="overlay"></div>
+        <div class="container position-relative z-3 mx-auto text-center">
+          <h2 class="display-1 fw-bolder">50% OFF</h2>
+          <p class="my-3 display-6 fw-bold">Sunday Special Offer</p>
+          <span class="fs-3 fw-medium"
+            >Only for Sunday from 1st Jan to 30th Jan 2045
+          </span>
+
+          <form class="w-25 mt-3 mx-auto">
+            <div class="input-group">
+              <input
+                type="email"
+                class="form-control rounded-0 p-3"
+                placeholder="Your Email"
+              />
+              <button class="btn btn-lg btn-main" type="button">Sign Up</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- menu -->
+      <section class="menu py-5">
+        <div class="text-center pb-5 sec-heading">
+          <h2 class="text-uppercase fs-4 fw-bold">Menu & Pricing</h2>
+          <p class="display-4 fw-bold">Competitive Pricing</p>
+        </div>
+        <section class="container">
+          <div class="row row-cols-1 row-cols-lg-2 g-5 w-100">
+            <div class="md:col-6 menu-card">
+              <h3 class="fw-bold display-6 pb-5">Hot Coffee</h3>
+              <article class="row mb-4 align-items-center">
+                <div class="col-3 position-relative">
+                  <span
+                    class="menu-price position-absolute text-center rounded-circle"
+                  >
+                    <span class="fw-medium fs-5">$5</span>
+                  </span>
+                  <img
+                    src="./assets/menu-1.jpg"
+                    alt="menu 1 image"
+                    class="ratio ratio-1x1 rounded-circle overflow-hidden"
+                  />
+                </div>
+                <div class="col-8">
+                  <h3 class="fs-4 fw-bold pb-1">Black Coffee</h3>
+                  <p>
+                    Sit lorem ipsum et diam elitr est dolor sed duo guberg sea
+                    et et lorem dolor
+                  </p>
+                </div>
+              </article>
+              <article class="row mb-4 align-items-center">
+                <div class="col-3 position-relative">
+                  <span
+                    class="menu-price position-absolute text-center rounded-circle"
+                  >
+                    <span class="fw-medium fs-5">$7</span>
+                  </span>
+                  <img
+                    src="./assets/menu-2.jpg"
+                    alt="menu 2 image"
+                    class="ratio ratio-1x1 rounded-circle overflow-hidden"
+                  />
+                </div>
+                <div class="col-8">
+                  <h3 class="fs-4 fw-bold pb-1">Chocolete Coffee</h3>
+                  <p>
+                    Sit lorem ipsum et diam elitr est dolor sed duo guberg sea
+                    et et lorem dolor
+                  </p>
+                </div>
+              </article>
+              <article class="row mb-4 align-items-center">
+                <div class="col-3 position-relative">
+                  <span
+                    class="menu-price position-absolute text-center rounded-circle"
+                  >
+                    <span class="fw-medium fs-5">$9</span>
+                  </span>
+                  <img
+                    src="./assets/menu-3.jpg"
+                    alt="menu 3 image"
+                    class="ratio ratio-1x1 rounded-circle overflow-hidden"
+                  />
+                </div>
+                <div class="col-8">
+                  <h3 class="fs-4 fw-bold pb-1">Coffee With Milk</h3>
+                  <p>
+                    Sit lorem ipsum et diam elitr est dolor sed duo guberg sea
+                    et et lorem dolor
+                  </p>
+                </div>
+              </article>
+            </div>
+            <div class="md:col-6 menu-card">
+              <h3 class="fw-bold display-6 pb-5">Cold Coffee</h3>
+              <article class="row mb-4 align-items-center">
+                <div class="col-3 position-relative">
+                  <span
+                    class="menu-price position-absolute text-center rounded-circle"
+                  >
+                    <span class="fw-medium fs-5">$5</span>
+                  </span>
+                  <img
+                    src="./assets/menu-1.jpg"
+                    alt="menu 1 image"
+                    class="ratio ratio-1x1 rounded-circle overflow-hidden"
+                  />
+                </div>
+                <div class="col-8">
+                  <h3 class="fs-4 fw-bold pb-1">Black Coffee</h3>
+                  <p>
+                    Sit lorem ipsum et diam elitr est dolor sed duo guberg sea
+                    et et lorem dolor
+                  </p>
+                </div>
+              </article>
+              <article class="row mb-4 align-items-center">
+                <div class="col-3 position-relative">
+                  <span
+                    class="menu-price position-absolute text-center rounded-circle"
+                  >
+                    <span class="fw-medium fs-5">$7</span>
+                  </span>
+                  <img
+                    src="./assets/menu-2.jpg"
+                    alt="menu 2 image"
+                    class="ratio ratio-1x1 rounded-circle overflow-hidden"
+                  />
+                </div>
+                <div class="col-8">
+                  <h3 class="fs-4 fw-bold pb-1">Chocolete Coffee</h3>
+                  <p>
+                    Sit lorem ipsum et diam elitr est dolor sed duo guberg sea
+                    et et lorem dolor
+                  </p>
+                </div>
+              </article>
+              <article class="row mb-4 align-items-center">
+                <div class="col-3 position-relative">
+                  <span
+                    class="menu-price position-absolute text-center rounded-circle"
+                  >
+                    <span class="fw-medium fs-5">$9</span>
+                  </span>
+                  <img
+                    src="./assets/menu-3.jpg"
+                    alt="menu 3 image"
+                    class="ratio ratio-1x1 rounded-circle overflow-hidden"
+                  />
+                </div>
+                <div class="col-8">
+                  <h3 class="fs-4 fw-bold pb-1">Coffee With Milk</h3>
+                  <p>
+                    Sit lorem ipsum et diam elitr est dolor sed duo guberg sea
+                    et et lorem dolor
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- contact -->
+      <section class="contact">
+        <div
+          class="container p-0 position-relative overlay-top overlay-bottom overflow-hidden"
+        >
+          <div class="overlay"></div>
+          <div
+            class="row row-cols-1 row-cols-lg-2 align-items-center h-100 position-relative z-3"
+          >
+            <section class="text-white p-5">
+              <h3 class="display-3 fw-bolder">30% OFF</h3>
+              <p class="display-6 fw-bold my-3">For Online Reservation</p>
+              <p class="lead mb-4">
+                Lorem justo clita erat lorem labore ea, justo dolor lorem ipsum
+                ut sed eos, ipsum et dolor kasd sit ea justo. Erat justo sed sed
+                diam. Ea et erat ut sed diam sea
+              </p>
+              <ul class="list-unstyled mt-3 fs-5">
+                <li class="position-relative ps-5 mb-1">
+                  Lorem ipsum dolor sit amet
+                </li>
+                <li class="position-relative ps-5 mb-1">
+                  Lorem ipsum dolor sit amet
+                </li>
+                <li class="position-relative ps-5 mb-1">
+                  Lorem ipsum dolor sit amet
+                </li>
+              </ul>
+            </section>
+            <section class="p-5 bg-main-transparent text-white">
+              <h3 class="display-6 fw-bold text-center pt-5">
+                Book Your Table
+              </h3>
+              <form class="py-5">
+                <input
+                  class="form-control mb-3 bg-transparent rounded-0 py-3 px-4"
+                  type="text"
+                  placeholder="Name"
+                />
+                <input
+                  class="form-control mb-3 bg-transparent rounded-0 py-3 px-4"
+                  type="email"
+                  placeholder="Email"
+                />
+                <input
+                  class="form-control mb-3 bg-transparent rounded-0 py-3 px-4"
+                  type="date"
+                  placeholder="Date"
+                />
+                <input
+                  class="form-control mb-3 bg-transparent rounded-0 py-3 px-4"
+                  type="time"
+                  placeholder="Time"
+                />
+                <input
+                  class="form-control mb-3 bg-transparent rounded-0 py-3 px-4"
+                  type="text"
+                  placeholder="Person"
+                />
+                <button class="btn btn-lg btn-main w-100 py-3">Book Now</button>
+              </form>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <!-- testimonials -->
+      <section class="testimonials py-5">
+        <div class="text-center pb-5 sec-heading">
+          <h2 class="text-uppercase fs-4 fw-bold">Testimonial</h2>
+          <p class="display-4 fw-bold">Our Clients Say</p>
+        </div>
+        <div class="own-carousel__container container">
+          <div class="own-carousel__outer">
+            <div class="own-carousel">
+              <article class="own-carousel__item testimonial-card px-2">
+                <div class="row align-content-center">
+                  <div class="col-3">
+                    <img src="./assets/testimonial-1.jpg" alt="user 1 image" />
+                  </div>
+                  <div class="col-9 ps-4 py-3">
+                    <h4 class="">Client Name</h4>
+                    <span class="fst-italic text-muted">Profession</span>
+                  </div>
+                </div>
+                <p class="text-muted mt-4 fs-5">
+                  Sed ea amet kasd elitr stet, stet rebum et ipsum est duo elitr
+                  eirmod clita lorem. Dolor tempor ipsum sanct clita
+                </p>
+              </article>
+              <article class="own-carousel__item testimonial-card px-2">
+                <div class="row align-content-center">
+                  <div class="col-3">
+                    <img src="./assets/testimonial-2.jpg" alt="user 2 image" />
+                  </div>
+                  <div class="col-9 ps-4 py-3">
+                    <h4 class="">Client Name</h4>
+                    <span class="fst-italic text-muted">Profession</span>
+                  </div>
+                </div>
+                <p class="text-muted mt-4 fs-5">
+                  Sed ea amet kasd elitr stet, stet rebum et ipsum est duo elitr
+                  eirmod clita lorem. Dolor tempor ipsum sanct clita
+                </p>
+              </article>
+              <article class="own-carousel__item testimonial-card px-2">
+                <div class="row align-content-center">
+                  <div class="col-3">
+                    <img src="./assets/testimonial-3.jpg" alt="user 3 image" />
+                  </div>
+                  <div class="col-9 ps-4 py-3">
+                    <h4 class="">Client Name</h4>
+                    <span class="fst-italic text-muted">Profession</span>
+                  </div>
+                </div>
+                <p class="text-muted mt-4 fs-5">
+                  Sed ea amet kasd elitr stet, stet rebum et ipsum est duo elitr
+                  eirmod clita lorem. Dolor tempor ipsum sanct clita
+                </p>
+              </article>
+              <article class="own-carousel__item testimonial-card px-2">
+                <div class="row align-content-center">
+                  <div class="col-3">
+                    <img src="./assets/testimonial-4.jpg" alt="user 4 image" />
+                  </div>
+                  <div class="col-9 ps-4 py-3">
+                    <h4 class="">Client Name</h4>
+                    <span class="fst-italic text-muted">Profession</span>
+                  </div>
+                </div>
+                <p class="text-muted mt-4 fs-5">
+                  Sed ea amet kasd elitr stet, stet rebum et ipsum est duo elitr
+                  eirmod clita lorem. Dolor tempor ipsum sanct clita
+                </p>
+              </article>
+              <article class="own-carousel__item testimonial-card px-2">
+                <div class="row align-content-center">
+                  <div class="col-3">
+                    <img src="./assets/testimonial-2.jpg" alt="user 2 image" />
+                  </div>
+                  <div class="col-9 ps-4 py-3">
+                    <h4 class="">Client Name</h4>
+                    <span class="fst-italic text-muted">Profession</span>
+                  </div>
+                </div>
+                <p class="text-muted mt-4 fs-5">
+                  Sed ea amet kasd elitr stet, stet rebum et ipsum est duo elitr
+                  eirmod clita lorem. Dolor tempor ipsum sanct clita
+                </p>
+              </article>
+              <article class="own-carousel__item testimonial-card px-2">
+                <div class="row align-content-center">
+                  <div class="col-3">
+                    <img src="./assets/testimonial-4.jpg" alt="user 4 image" />
+                  </div>
+                  <div class="col-9 ps-4 py-3">
+                    <h4 class="">Client Name</h4>
+                    <span class="fst-italic text-muted">Profession</span>
+                  </div>
+                </div>
+                <p class="text-muted mt-4 fs-5">
+                  Sed ea amet kasd elitr stet, stet rebum et ipsum est duo elitr
+                  eirmod clita lorem. Dolor tempor ipsum sanct clita
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- back to top button -->
+    <button class="back-top position-fixed btn btn-lg btn-main hide">
+      <i class="bi bi-chevron-double-up"></i>
+    </button>
+
+    <footer class="footer text-white py-5 position-relative overlay-top">
+      <div class="container position-relative z-3">
+        <div class="row py-5 gap-5 gap-lg-0">
+          <section class="col-md-5 col-lg-3">
+            <h4 class="text-uppercase fs-4 fw-bold ls-2 mb-4">Get In Touch</h4>
+            <ul class="list-unstyled">
+              <li class="fs-6 mb-3">
+                <i class="bi bi-geo-alt-fill me-2"></i> 123 Street, New York,
+                USA
+              </li>
+              <li class="fs-6 mb-3">
+                <i class="bi bi-telephone-fill me-2"></i> +012 345 67890
+              </li>
+              <li class="fs-6 mb-3">
+                <i class="bi bi-envelope-fill me-2"></i>
+                info@example.com
+              </li>
+            </ul>
+          </section>
+          <section class="col-md-5 col-lg-3">
+            <h4 class="text-uppercase fs-4 fw-bold ls-2 mb-4">Follow us</h4>
+            <p>
+              Amet elitr vero magna sed ipsum sit kasd sea elitr lorem rebum
+            </p>
+            <ul class="list-unstyled d-flex gap-3">
+              <li>
+                <a
+                  href="#"
+                  class="btn fs-5 btn-outline-light btn-lg-square rounded-0"
+                >
+                  <i class="bi bi-twitter"></i>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="btn fs-5 btn-outline-light btn-lg-square rounded-0"
+                  ><i class="bi bi-facebook"></i
+                ></a>
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="btn fs-5 btn-outline-light btn-lg-square rounded-0"
+                  ><i class="bi bi-linkedin"></i
+                ></a>
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="btn fs-5 btn-outline-light btn-lg-square rounded-0"
+                  ><i class="bi bi-instagram"></i
+                ></a>
+              </li>
+            </ul>
+          </section>
+          <section class="col-md-5 col-lg-3">
+            <h4 class="text-uppercase fs-4 fw-bold ls-2 mb-4">open hours</h4>
+            <p class="fs-5">
+              Monday - Friday <br />
+              8.00 AM - 8.00 PM
+            </p>
+            <p class="fs-5">
+              Saturday - Sunday <br />
+              2.00 PM - 8.00 PM
+            </p>
+          </section>
+          <section class="col-md-5 col-lg-3">
+            <h4 class="text-uppercase fs-4 fw-bold ls-2 mb-4">newslatter</h4>
+            <p>
+              Amet elitr vero magna sed ipsum sit kasd sea elitr lorem rebum
+            </p>
+            <form class="w-100 mt-3 mx-auto">
+              <div class="input-group">
+                <input
+                  type="email"
+                  class="form-control rounded-0 p-3"
+                  placeholder="Your Email"
+                />
+                <button class="btn btn-main" type="button">Sign Up</button>
+              </div>
+            </form>
+          </section>
+        </div>
+      </div>
+      <hr class="position-relative z-2" />
+      <div class="pt-2 fs-6 container position-relative z-3 text-center">
+        <p>Copyright &copy; <span>Domain</span>. All Rights Reserved.</p>
+        <p>
+          Designed by <span>Mohamed Nassar</span>. Distributed by
+          <span>ThemeWagon</span>
+        </p>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./own-carousel.min.js"></script>
+    <script src="./main.js"></script>
+  </body>
+</html>
